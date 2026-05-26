@@ -1,0 +1,18 @@
+# Runtime data
+grafana/data/
+loki/data/
+
+# Secrets
+secrets/
+.env
+
+# Optional noise
+*.log
+*.tmp
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
